@@ -1,16 +1,16 @@
-<h1><img src="./assets/gigabyte-control-center.svg" alt="" width="64" align="absmiddle" /> Gigabyte Control Center</h1>
+<h2><img src="./assets/gigabyte-control-center.svg" alt="" width="40" align="absmiddle" />&nbsp;&nbsp;Gigabyte Control Center</h2>
 
-### Eine Linux-Steuerung für Lüfter, Leistung und Tastaturbeleuchtung des Gigabyte G5 KF
+**Eine Linux-Steuerung für Lüfter, Leistung und Tastaturbeleuchtung des Gigabyte G5 KF**
 
 Unter Windows regelt Gigabytes Fn Control Center Lüfter und Leistungsmodus. Unter Linux macht das dieses Programm, mit Tray-Symbol und eigener Lüfterkurve.
 
-## So funktioniert’s
+### So funktioniert’s
 
 - Vier Leistungsmodi wie unter Windows, dazu Farbe und Helligkeit der Tastatur.
 - Lüfter automatisch, auf Maximum, mit fester Drehzahl oder nach eigener Temperaturkurve.
 - Grundlage sind die tuxedo-drivers, denn das G5 KF basiert auf Clevo.
 
-## Installation unter NixOS
+### Installation unter NixOS
 
 ```nix
 inputs.gigabyte-control-center.url = "github:notflask/gigabyte-control-center";
